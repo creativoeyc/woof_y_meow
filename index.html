@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#59c3e5">
+  <meta name="description" content="Repostería sana para celebrar a perros y gatos. Explora el catálogo Woof & Meow y agenda por WhatsApp.">
+  <title>Woof & Meow | Repostería sana para mascotas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Woof & Meow, inicio"><img src="img/logo.png" alt="Woof & Meow, repostería sana para mascotas"></a>
+    <nav aria-label="Navegación principal"><a href="#catalogo">Catálogo</a><a href="#pedidos">Cómo pedir</a><a class="nav-cta" href="#pedido">Arma tu pedido <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy"><p class="eyebrow"><span class="paw">✿</span> Hecho con amor para sus patitas</p><h1>Un día especial<br>merece algo <em>delicioso.</em></h1><p class="intro">Repostería sana para celebrar a tus perrhijos y gathijos. Elige sus favoritos y armemos juntos una celebración inolvidable.</p><a class="button button-pink" href="#catalogo">Descubrir el menú <span>↓</span></a><p class="hero-note">A veces el amor tiene forma de comida ♡</p></div>
+      <div class="hero-art"><div class="hero-image"><img src="img/pastel-grande.png" alt="Pastel de cumpleaños para mascota"><span class="photo-tag">Celebraciones<br>con mucho amor</span></div><div class="floating-note"><span>♡</span> Hecho para<br>consentirlos</div><span class="spark spark-one">✳</span><span class="spark spark-two">✦</span></div>
+    </section>
+    <section class="catalog section-wrap" id="catalogo">
+      <div class="section-heading"><div><p class="eyebrow">Pequeños grandes festejos</p><h2>El menú de la casa</h2></div><p>Recetas especiales para compartir<br>un momento muy suyo.</p></div>
+      <div class="product-grid">
+        <article class="product-card"><div class="product-photo"><img src="img/pastel-chico.png" alt="Pastel chico de cumpleaños"><span class="category">Pasteles</span></div><div class="product-info"><div class="product-title"><h3>Pastel de cumpleaños</h3><span class="price">$380</span></div><p>Chico · Un festejo hecho a su medida.</p><button class="add-button" data-add="pastel-chico">Agregar al pedido <span>＋</span></button></div></article>
+        <article class="product-card"><div class="product-photo"><img src="img/pastel-grande.png" alt="Pastel grande de cumpleaños"><span class="category">Pasteles</span></div><div class="product-info"><div class="product-title"><h3>Pastel de cumpleaños</h3><span class="price">$450</span></div><p>Grande · Para celebrar en grande.</p><button class="add-button" data-add="pastel-grande">Agregar al pedido <span>＋</span></button></div></article>
+        <article class="product-card"><div class="product-photo"><img src="img/wooffins.png" alt="Wooffins grandes"><span class="category">Muffins</span></div><div class="product-info"><div class="product-title"><h3>Wooffins</h3><span class="price">$120</span></div><p>6 piezas · Muffins grandes para compartir.</p><button class="add-button" data-add="wooffins">Agregar al pedido <span>＋</span></button></div></article>
+        <article class="product-card"><div class="product-photo"><img src="img/mini-wooffins.png" alt="Mini wooffins en forma de huesito"><span class="category">Muffins</span></div><div class="product-info"><div class="product-title"><h3>Mini Wooffins</h3><span class="price">$90</span></div><p>20 piezas · Pequeños bocados de felicidad.</p><button class="add-button" data-add="mini-wooffins">Agregar al pedido <span>＋</span></button></div></article>
+        <article class="product-card"><div class="product-photo"><img src="img/galletas.png" alt="Galletas para mascotas"><span class="category">Galletitas</span></div><div class="product-info"><div class="product-title"><h3>Galletas</h3><span class="price">$70</span></div><p>Bolsa de 100 g · Elige proteína o frutas por WhatsApp.</p><button class="add-button" data-add="galletas">Agregar al pedido <span>＋</span></button></div></article>
+        <article class="note-card"><span class="note-icon">♡</span><p>Un ingrediente que nunca falta:</p><h3>mucho amor<br>en cada mordida.</h3><span class="note-squiggle">〰</span></article>
+      </div>
+    </section>
+    <section class="order-area" id="pedidos"><div class="order-inner"><div class="order-copy"><p class="eyebrow">Lo hacemos fácil</p><h2>Su celebración<br>empieza aquí.</h2><p>Cuéntanos qué se te antoja y coordinamos juntos los detalles por WhatsApp.</p><div class="steps"><div><span>01</span><p><b>Elige sus favoritos</b><br>Arma tu pedido desde el menú.</p></div><div><span>02</span><p><b>Agenda con anticipación</b><br>Solicita con al menos 3 días.</p></div><div><span>03</span><p><b>¡A celebrar!</b><br>50% de anticipo y el resto al recibir.</p></div></div><p class="delivery">¿Prefieres recibirlo en casa? Envío por Uber o Didi con costo extra a cargo del cliente.</p></div>
+      <div class="order-box" id="pedido"><div class="box-heading"><div><span class="box-kicker">Tu selección</span><h3>Arma tu pedido</h3></div><span class="bag-icon">♡</span></div><div id="cart-items" class="cart-items"><p class="empty-cart">Tu pedido está vacío.<br>Agrega productos del menú para continuar.<br><a href="#catalogo">Explorar el menú ↑</a></p></div><div class="date-field"><label for="delivery-date">¿Para qué día lo necesitas?</label><input id="delivery-date" type="date"><small>Recuerda agendar con al menos 3 días de anticipación.</small></div><div class="total-row"><span>Total estimado</span><strong id="cart-total">$0</strong></div><button id="whatsapp-button" class="button whatsapp-button">Agenda por WhatsApp <span>↗</span></button><p class="deposit-note">Se agenda con 50% de anticipo. El resto se paga a la entrega.</p><p id="form-message" class="form-message" role="status" aria-live="polite"></p></div>
+    </div></section>
+    <section class="closing"><span>♡</span><h2>El cumpleaños de tu perrhijo<br>y gathijo es su día especial.</h2><p>Escríbenos y personalicemos juntos su celebración.</p><a href="#pedido">Vamos a celebrarlo <span>↗</span></a></section>
+  </main>
+  <footer><img src="img/logo.png" alt="Woof & Meow"><p>Repostería sana para mascotas · Hecho con amor ♡</p><a href="https://wa.me/525527237868" target="_blank" rel="noopener">WhatsApp</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>
